@@ -1,4 +1,5 @@
  
 
  clone https://username:password@github.com/RupeWard/WaveFormTool
-
+ git config --local user.name username
+ git config --local user.email email 
